@@ -1,5 +1,9 @@
 ![Tu consejo de 5 asesores](portada-notion.png)
 
+> **Antes de nada: ¿qué es una skill?**
+>
+> Una skill es un archivo con instrucciones que le das a Claude una sola vez y que él usa cada vez que lo necesitas, sin que tengas que volver a explicárselo. Piensa en ella como una receta: le dice qué hacer, en qué orden y cómo quieres el resultado, y Claude la sigue igual todas las veces. La instalas una vez en tu cuenta y se activa sola cuando escribes la palabra que la llama, en este caso «consejo».
+
 # Tu consejo de 5 asesores: cómo instalarlo en 2 minutos
 
 Aquí tienes la skill que uso para que Claude deje de darme la razón en todo. Una skill es como un manual que Claude sigue siempre igual: cuando le traes una decisión, en vez de contestarte él solo, monta un consejo de 5 asesores que piensan distinto, se corrigen entre ellos y un presidente te da un veredicto y un solo paso.
@@ -38,6 +42,17 @@ Si usas git, también puedes copiarla directamente:
 git clone https://github.com/laramontesav-eng/consejo-llm.git
 cp -r consejo-llm/consejo-llm ~/.claude/skills/
 ```
+
+## Si con lo anterior no te has aclarado (porque no eres técnico)
+
+Tranquilo, hay una forma todavía más fácil: que te la instale el propio Claude.
+
+1. Abre una conversación nueva en Claude.
+2. Adjunta el archivo [SKILL.md](consejo-llm/SKILL.md) o pega el enlace de este repositorio: https://github.com/laramontesav-eng/consejo-llm
+3. Escríbele: **«Instálame esta skill»**.
+4. Claude te la prepara y te sale para guardarla. Dale a guardar y listo.
+
+Si no te aparece la opción de guardarla, Claude te da el archivo listo: lo subes en Configuración → Skills, como en la primera opción.
 
 ## Cómo se usa
 

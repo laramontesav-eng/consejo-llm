@@ -21,11 +21,12 @@ Te va a decir cosas que no quieres oír. Para eso está.
 
 1. Entra en **claude.ai** y abre **Configuración** (abajo a la izquierda, en tu nombre).
 2. Ve a **Capacidades**. Comprueba que está activada la opción de **ejecutar código y crear archivos**: sin eso, las skills no funcionan.
-3. En esa misma pantalla, busca el apartado **Skills** y pulsa **Subir skill**.
-4. Elige el archivo **consejo-llm.zip**.
-5. Comprueba que aparece **consejo-llm** en la lista y que está **activada**.
+3. Entra en [claude.ai/plugins](https://claude.ai/plugins) o pulsa **Plugins** en el menú lateral.
+4. Pulsa **Añadir** y después **Subir plugin**. Sí, pone plugin, pero también sirve para skills.
+5. Elige el archivo **consejo-llm.zip**.
+6. Comprueba que aparece **consejo-llm** en la lista y que está **activada**.
 
-Listo. Si Claude cambia de sitio algún botón, busca «Skills» dentro de Configuración: siempre está por ahí.
+Si en tu menú pone **Personalizar** en vez de Plugins, entra ahí, ve a **Skills** y sube el archivo desde el botón **+**.
 
 ## Si usas Claude Code (en el ordenador)
 
@@ -52,7 +53,7 @@ Tranquilo, hay una forma todavía más fácil: que te la instale el propio Claud
 3. Escríbele: **«Instálame esta skill»**.
 4. Claude te la prepara y te sale para guardarla. Dale a guardar y listo.
 
-Si no te aparece la opción de guardarla, Claude te da el archivo listo: lo subes en Configuración → Skills, como en la primera opción.
+Si no te aparece la opción de guardarla, Claude te da el archivo listo: lo subes desde Plugins, como en la primera opción.
 
 ## Cómo se usa
 
